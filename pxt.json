@@ -1,11 +1,11 @@
 {
     "name": "makejunior-car",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "MakeJunior car: picture blocks for robot cars, for young children (about 5-8), for the micro:bit. Works with Microsoft MakeCode.",
     "dependencies": {
         "core": "*",
         "radio": "*",
-        "makejunior": "github:CalDole/pxt-makejunior#v0.1.0",
+        "makejunior": "github:CalDole/pxt-makejunior#v0.2.0",
         "microbit-robot": "github:microsoft/microbit-robot#v2.7.4"
     },
     "files": [
