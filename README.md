@@ -24,6 +24,10 @@ MakeJunior and the robot library are added automatically.
 An adult puts the 🚗 block into *on start* and picks the car model from the
 list. Without it, the LED screen shows an arrow instead of driving.
 
+The list holds the cars of the robot library, plus the **Keyestudio KS4036F**,
+whose driver is part of this extension (`ks4036f.ts`). It is not the same car as
+the "keystudio mini smart robot" in the list.
+
 ## Blocks
 
 | Block | Shape | What it does |

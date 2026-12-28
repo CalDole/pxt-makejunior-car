@@ -10,7 +10,8 @@
     },
     "files": [
         "README.md",
-        "car.ts"
+        "car.ts",
+        "ks4036f.ts"
     ],
     "testFiles": [
         "test.ts"

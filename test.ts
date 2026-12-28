@@ -1,7 +1,7 @@
 // Compile test: uses every car block. Kept small, because the robot library
 // leaves little room on the micro:bit V1.
 
-jrCar.start(robot.elecfreaksCuteBot)
+jrCar.start(robot.keyestudioKS4036F)
 
 // "Press A: drive until the wall, then turn around."
 jr.onButton(JrButton.A, function () {
