@@ -1,6 +1,6 @@
 {
     "name": "makejunior-car",
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "MakeJunior car: picture blocks for robot cars, for young children (about 5-8), for the micro:bit. Works with Microsoft MakeCode.",
     "dependencies": {
         "core": "*",
